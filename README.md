@@ -2,7 +2,7 @@
 
 # 🏆 Apoiadores Oficiais — Titãs Casca Grossa Suprema
 
-![Membros](https://img.shields.io/badge/Membros_Ativos-80-22c55e?style=for-the-badge)
+![Membros](https://img.shields.io/badge/Membros_Ativos-79-22c55e?style=for-the-badge)
 ![Bolsistas](https://img.shields.io/badge/Bolsistas-1-f97316?style=for-the-badge)
 ![Conteúdo](https://img.shields.io/badge/Conteúdo_Exclusivo-50%2B_horas-3b82f6?style=for-the-badge)
 ![Aulas](https://img.shields.io/badge/Aulas_ao_Vivo-Toda_Segunda-a855f7?style=for-the-badge)
@@ -24,7 +24,7 @@
 
 ## 🎖️ Hall dos Apoiadores
 
-> 📅 Atualizado em: 29/11/2026 | Total: **81** apoiadores
+> 📅 Atualizado em: 01/12/2026 | Total: **80** apoiadores
 
 ### 💎 Elite (36+ meses) — 4 membros
 
@@ -47,7 +47,7 @@
 | Rubens Henrique L. de Oliveira | Vinícius Duarte Arrigoni | William Costa e Silva |
 | Odnei Cesar Macalossi |  |  |
 
-### 🥇 Ouro (12+ meses) — 28 membros
+### 🥇 Ouro (12+ meses) — 27 membros
 
 | | | |
 |---|---|---|
@@ -55,12 +55,11 @@
 | Carlos Rodrigues Paiva | Charles Dayan Farias de Jesus | Diego dos Santos Simão |
 | Franco Sciolla Ferrari | Frankhil Contreras Salgado | Gabriel Hernandez Rozo |
 | Gustavo dos Santos Cunha | Hubertt Kenned Elias Jr | João Lucas Lins Bomfim |
-| João Manoel Folador Rodriguez | José Antônio Marques  | Leví Pereira Quissola |
-| Lucas Rigolo Ortiz de Camargo  | Luellen Pereira Rocha | Luiz Augusto da Cruz Meleiro |
-| Luiz Guilherme Roquette Lopreato | Magnus Costa Miranda | Marcelo Dahan Gomes da Silva |
-| Marcos Vinícius Aquino Lopes | Mateus de Andrade Vasconcelos | Nathalia Wisniewski Siqueira |
-| Sônia Kesserlingh | Thiago da Silva Oliveira | Thiago Francisco Ferreira |
-| Tiago Domingues Figueiredo |  |  |
+| João Manoel Folador Rodriguez | Leví Pereira Quissola | Lucas Rigolo Ortiz de Camargo  |
+| Luellen Pereira Rocha | Luiz Augusto da Cruz Meleiro | Luiz Guilherme Roquette Lopreato |
+| Magnus Costa Miranda | Marcelo Dahan Gomes da Silva | Marcos Vinícius Aquino Lopes |
+| Mateus de Andrade Vasconcelos | Nathalia Wisniewski Siqueira | Sônia Kesserlingh |
+| Thiago da Silva Oliveira | Thiago Francisco Ferreira | Tiago Domingues Figueiredo |
 
 ### 🥈 Prata (9+ meses) — 7 membros
 
@@ -70,21 +69,21 @@
 | João Paulo Martins Laudares dos Santos | Maria Eduarda Alves Barnabé | Michelle Ayres de Campos Pinto |
 | Tiago Silva Marques |  |  |
 
-### 🌟 Apoiador (6+ meses) — 7 membros
+### 🌟 Apoiador (6+ meses) — 8 membros
 
 | | | |
 |---|---|---|
 | Matheus Luiz D Imperio Donini | Matheus Feliciano Barros Gomes | Edilton Nunes da Silva |
 | Admilson Lopes Vieira | Ângelo Lucas Silveira Castro | Samuel |
-| Gisele Garducci |  |  |
+| Gisele Garducci | Lucas Pontes Leal |  |
 
-### 🔹 Novo apoiador — 9 membros
+### 🔹 Novo apoiador — 8 membros
 
 | | | |
 |---|---|---|
-| Lucas Pontes Leal | João Vitor de Souza Paz | Vitória Silva |
-| Leonardo Holanda | Artur Florencio Cornacini | Gilberto Ribeiro Pinto Júnior |
-| Pedro Luiz de Queiroz Martins | Vinícius Cardoso Pereira da Silva | Rita Viana |
+| João Vitor de Souza Paz | Vitória Silva | Leonardo Holanda |
+| Artur Florencio Cornacini | Gilberto Ribeiro Pinto Júnior | Pedro Luiz de Queiroz Martins |
+| Vinícius Cardoso Pereira da Silva | Rita Viana |  |
 
 ### 🎓 Bolsistas — 1 membro
 
