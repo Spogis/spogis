@@ -2,7 +2,7 @@
 
 # 🏆 Apoiadores Oficiais — Titãs Casca Grossa Suprema
 
-![Membros](https://img.shields.io/badge/Membros_Ativos-79-22c55e?style=for-the-badge)
+![Membros](https://img.shields.io/badge/Membros_Ativos-78-22c55e?style=for-the-badge)
 ![Bolsistas](https://img.shields.io/badge/Bolsistas-1-f97316?style=for-the-badge)
 ![Conteúdo](https://img.shields.io/badge/Conteúdo_Exclusivo-50%2B_horas-3b82f6?style=for-the-badge)
 ![Aulas](https://img.shields.io/badge/Aulas_ao_Vivo-Toda_Segunda-a855f7?style=for-the-badge)
@@ -24,7 +24,7 @@
 
 ## 🎖️ Hall dos Apoiadores
 
-> 📅 Atualizado em: 06/12/2026 | Total: **80** apoiadores
+> 📅 Atualizado em: 08/12/2026 | Total: **79** apoiadores
 
 ### 💎 Elite (36+ meses) — 4 membros
 
@@ -61,13 +61,12 @@
 | Mateus de Andrade Vasconcelos | Nathalia Wisniewski Siqueira | Sônia Kesserlingh |
 | Thiago da Silva Oliveira | Thiago Francisco Ferreira | Tiago Domingues Figueiredo |
 
-### 🥈 Prata (9+ meses) — 7 membros
+### 🥈 Prata (9+ meses) — 6 membros
 
 | | | |
 |---|---|---|
-| Ariel Toledo Goulart de Assis | Daniel Rodrigues de Oliveira da Costa | Ícaro Vinícius de Souza Juvenal |
-| João Paulo Martins Laudares dos Santos | Maria Eduarda Alves Barnabé | Michelle Ayres de Campos Pinto |
-| Tiago Silva Marques |  |  |
+| Ariel Toledo Goulart de Assis | Daniel Rodrigues de Oliveira da Costa | João Paulo Martins Laudares dos Santos |
+| Maria Eduarda Alves Barnabé | Michelle Ayres de Campos Pinto | Tiago Silva Marques |
 
 ### 🌟 Apoiador (6+ meses) — 8 membros
 
