@@ -24,7 +24,7 @@
 
 ## 🎖️ Hall dos Apoiadores
 
-> 📅 Atualizado em: 17/12/2026 | Total: **82** apoiadores
+> 📅 Atualizado em: 21/12/2026 | Total: **82** apoiadores
 
 ### 💎 Elite (36+ meses) — 4 membros
 
@@ -46,45 +46,44 @@
 | Raniere Pereira de Paula | Rayan Lima Fernandes | Rubens Henrique L. de Oliveira |
 | Vinícius Duarte Arrigoni | William Costa e Silva | Odnei Cesar Macalossi |
 
-### 🥇 Ouro (12+ meses) — 31 membros
+### 🥇 Ouro (12+ meses) — 32 membros
 
 | | | |
 |---|---|---|
 | Alfredo Vitali | Anderson Luiz Pereira | Andy Avimael Saavedra Mendoza |
-| Carlos Rodrigues Paiva | Charles Dayan Farias de Jesus | Diego dos Santos Simão |
-| Franco Sciolla Ferrari | Frankhil Contreras Salgado | Gabriel Hernandez Rozo |
-| Gustavo dos Santos Cunha | Hubertt Kenned Elias Jr | Ícaro Vinícius de Souza Juvenal |
-| João Lucas Lins Bomfim | João Manoel Folador Rodriguez | João Rui Barbosa de Alencar |
-| Julio Cesar do Carmo | Leví Pereira Quissola | Lucas Rigolo Ortiz de Camargo  |
-| Luellen Pereira Rocha | Luiz Augusto da Cruz Meleiro | Luiz Guilherme Roquette Lopreato |
-| Magnus Costa Miranda | Marcelo Dahan Gomes da Silva | Marcos Vinícius Aquino Lopes |
-| Mateus de Andrade Vasconcelos | Nathalia Wisniewski Siqueira | Sônia Kesserlingh |
-| Thiago da Silva Oliveira | Thiago Francisco Ferreira | Tiago Domingues Figueiredo |
-| Tiago Silva Marques |  |  |
+| Carlos Rodrigues Paiva | Charles Dayan Farias de Jesus | Daniel Rodrigues de Oliveira da Costa |
+| Diego dos Santos Simão | Franco Sciolla Ferrari | Frankhil Contreras Salgado |
+| Gabriel Hernandez Rozo | Gustavo dos Santos Cunha | Hubertt Kenned Elias Jr |
+| Ícaro Vinícius de Souza Juvenal | João Lucas Lins Bomfim | João Manoel Folador Rodriguez |
+| João Rui Barbosa de Alencar | Julio Cesar do Carmo | Leví Pereira Quissola |
+| Lucas Rigolo Ortiz de Camargo  | Luellen Pereira Rocha | Luiz Augusto da Cruz Meleiro |
+| Luiz Guilherme Roquette Lopreato | Magnus Costa Miranda | Marcelo Dahan Gomes da Silva |
+| Marcos Vinícius Aquino Lopes | Mateus de Andrade Vasconcelos | Nathalia Wisniewski Siqueira |
+| Sônia Kesserlingh | Thiago da Silva Oliveira | Thiago Francisco Ferreira |
+| Tiago Domingues Figueiredo | Tiago Silva Marques |  |
 
-### 🥈 Prata (9+ meses) — 4 membros
+### 🥈 Prata (9+ meses) — 3 membros
 
 | | | |
 |---|---|---|
-| Ariel Toledo Goulart de Assis | Daniel Rodrigues de Oliveira da Costa | João Paulo Martins Laudares dos Santos |
-| Maria Eduarda Alves Barnabé |  |  |
+| Ariel Toledo Goulart de Assis | João Paulo Martins Laudares dos Santos | Maria Eduarda Alves Barnabé |
 
-### 🌟 Apoiador (6+ meses) — 8 membros
+### 🌟 Apoiador (6+ meses) — 7 membros
 
 | | | |
 |---|---|---|
 | Matheus Luiz D Imperio Donini | Matheus Feliciano Barros Gomes | Edilton Nunes da Silva |
-| Admilson Lopes Vieira | Ângelo Lucas Silveira Castro | Samuel |
-| Gisele Garducci | Lucas Pontes Leal |  |
+| Admilson Lopes Vieira | Ângelo Lucas Silveira Castro | Gisele Garducci |
+| Lucas Pontes Leal |  |  |
 
-### 🔹 Novo apoiador — 10 membros
+### 🔹 Novo apoiador — 11 membros
 
 | | | |
 |---|---|---|
 | João Vitor de Souza Paz | Vitória Silva | Leonardo Holanda |
 | Artur Florencio Cornacini | Gilberto Ribeiro Pinto Júnior | Pedro Luiz de Queiroz Martins |
 | Vinícius Cardoso Pereira da Silva | Rita Viana | Carlos Eduardo Pantoja |
-| Matheus Rodrigues Gonçalves |  |  |
+| Matheus Rodrigues Gonçalves | Willian Martins |  |
 
 ### 🎓 Bolsistas — 1 membro
 
