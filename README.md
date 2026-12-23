@@ -2,7 +2,7 @@
 
 # 🏆 Apoiadores Oficiais — Titãs Casca Grossa Suprema
 
-![Membros](https://img.shields.io/badge/Membros_Ativos-81-22c55e?style=for-the-badge)
+![Membros](https://img.shields.io/badge/Membros_Ativos-79-22c55e?style=for-the-badge)
 ![Bolsistas](https://img.shields.io/badge/Bolsistas-1-f97316?style=for-the-badge)
 ![Conteúdo](https://img.shields.io/badge/Conteúdo_Exclusivo-50%2B_horas-3b82f6?style=for-the-badge)
 ![Aulas](https://img.shields.io/badge/Aulas_ao_Vivo-Exclusivas-a855f7?style=for-the-badge)
@@ -24,7 +24,7 @@
 
 ## 🎖️ Hall dos Apoiadores
 
-> 📅 Atualizado em: 21/12/2026 | Total: **82** apoiadores
+> 📅 Atualizado em: 23/12/2026 | Total: **80** apoiadores
 
 ### 💎 Elite (36+ meses) — 4 membros
 
@@ -33,18 +33,18 @@
 | Daniel Wagner Oliveira de Medeiros | Fernando Fernandes Vieira  | Fernando Miguel de Amorim Lino |
 | Izabela Mendes Alves |  |  |
 
-### 🚀 Super Longevity (24+ meses) — 24 membros
+### 🚀 Super Longevity (24+ meses) — 23 membros
 
 | | | |
 |---|---|---|
 | Bruno Marcelo Corbalán Da Mota | Carlos Alexandre Moreira da Silva | Cláudia Ferreira da Silva Lirio |
-| Diener Volpin Ribeiro Fontoura | Diocleciano Januário | Dyenny Ellen Lima Lhamas  |
-| Eron Paulo Borges Filho | Fabiano Bisinella Scheufele | Hugo Valença |
-| Isabela Dalmolin Battistella | Isaias Surgek De Almeida  | Luis Gustavo Assunção Carneiro |
-| Marcos Guimarães Duarte Dias | Matheus Langendorf | Moysés Naves de Moraes |
-| Nathan Alves de Oliveira Framba | Nicholas Islongo Canabarro | Pablo Jimenez Salces |
-| Raniere Pereira de Paula | Rayan Lima Fernandes | Rubens Henrique L. de Oliveira |
-| Vinícius Duarte Arrigoni | William Costa e Silva | Odnei Cesar Macalossi |
+| Diocleciano Januário | Dyenny Ellen Lima Lhamas  | Eron Paulo Borges Filho |
+| Fabiano Bisinella Scheufele | Hugo Valença | Isabela Dalmolin Battistella |
+| Isaias Surgek De Almeida  | Luis Gustavo Assunção Carneiro | Marcos Guimarães Duarte Dias |
+| Matheus Langendorf | Moysés Naves de Moraes | Nathan Alves de Oliveira Framba |
+| Nicholas Islongo Canabarro | Pablo Jimenez Salces | Raniere Pereira de Paula |
+| Rayan Lima Fernandes | Rubens Henrique L. de Oliveira | Vinícius Duarte Arrigoni |
+| William Costa e Silva | Odnei Cesar Macalossi |  |
 
 ### 🥇 Ouro (12+ meses) — 32 membros
 
@@ -68,13 +68,12 @@
 |---|---|---|
 | Ariel Toledo Goulart de Assis | João Paulo Martins Laudares dos Santos | Maria Eduarda Alves Barnabé |
 
-### 🌟 Apoiador (6+ meses) — 7 membros
+### 🌟 Apoiador (6+ meses) — 6 membros
 
 | | | |
 |---|---|---|
-| Matheus Luiz D Imperio Donini | Matheus Feliciano Barros Gomes | Edilton Nunes da Silva |
-| Admilson Lopes Vieira | Ângelo Lucas Silveira Castro | Gisele Garducci |
-| Lucas Pontes Leal |  |  |
+| Matheus Feliciano Barros Gomes | Edilton Nunes da Silva | Admilson Lopes Vieira |
+| Ângelo Lucas Silveira Castro | Gisele Garducci | Lucas Pontes Leal |
 
 ### 🔹 Novo apoiador — 11 membros
 
