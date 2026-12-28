@@ -2,7 +2,7 @@
 
 # 🏆 Apoiadores Oficiais — Titãs Casca Grossa Suprema
 
-![Membros](https://img.shields.io/badge/Membros_Ativos-79-22c55e?style=for-the-badge)
+![Membros](https://img.shields.io/badge/Membros_Ativos-80-22c55e?style=for-the-badge)
 ![Bolsistas](https://img.shields.io/badge/Bolsistas-1-f97316?style=for-the-badge)
 ![Conteúdo](https://img.shields.io/badge/Conteúdo_Exclusivo-50%2B_horas-3b82f6?style=for-the-badge)
 ![Aulas](https://img.shields.io/badge/Aulas_ao_Vivo-Exclusivas-a855f7?style=for-the-badge)
@@ -24,7 +24,7 @@
 
 ## 🎖️ Hall dos Apoiadores
 
-> 📅 Atualizado em: 23/12/2026 | Total: **80** apoiadores
+> 📅 Atualizado em: 28/12/2026 | Total: **81** apoiadores
 
 ### 💎 Elite (36+ meses) — 4 membros
 
@@ -33,20 +33,20 @@
 | Daniel Wagner Oliveira de Medeiros | Fernando Fernandes Vieira  | Fernando Miguel de Amorim Lino |
 | Izabela Mendes Alves |  |  |
 
-### 🚀 Super Longevity (24+ meses) — 23 membros
+### 🚀 Super Longevity (24+ meses) — 24 membros
 
 | | | |
 |---|---|---|
 | Bruno Marcelo Corbalán Da Mota | Carlos Alexandre Moreira da Silva | Cláudia Ferreira da Silva Lirio |
-| Diocleciano Januário | Dyenny Ellen Lima Lhamas  | Eron Paulo Borges Filho |
-| Fabiano Bisinella Scheufele | Hugo Valença | Isabela Dalmolin Battistella |
-| Isaias Surgek De Almeida  | Luis Gustavo Assunção Carneiro | Marcos Guimarães Duarte Dias |
-| Matheus Langendorf | Moysés Naves de Moraes | Nathan Alves de Oliveira Framba |
-| Nicholas Islongo Canabarro | Pablo Jimenez Salces | Raniere Pereira de Paula |
-| Rayan Lima Fernandes | Rubens Henrique L. de Oliveira | Vinícius Duarte Arrigoni |
-| William Costa e Silva | Odnei Cesar Macalossi |  |
+| Diener Volpin Ribeiro Fontoura | Diocleciano Januário | Dyenny Ellen Lima Lhamas  |
+| Eron Paulo Borges Filho | Fabiano Bisinella Scheufele | Hugo Valença |
+| Isabela Dalmolin Battistella | Isaias Surgek De Almeida  | Luis Gustavo Assunção Carneiro |
+| Marcos Guimarães Duarte Dias | Matheus Langendorf | Moysés Naves de Moraes |
+| Nathan Alves de Oliveira Framba | Nicholas Islongo Canabarro | Pablo Jimenez Salces |
+| Raniere Pereira de Paula | Rayan Lima Fernandes | Rubens Henrique L. de Oliveira |
+| Vinícius Duarte Arrigoni | William Costa e Silva | Odnei Cesar Macalossi |
 
-### 🥇 Ouro (12+ meses) — 32 membros
+### 🥇 Ouro (12+ meses) — 33 membros
 
 | | | |
 |---|---|---|
@@ -55,34 +55,35 @@
 | Diego dos Santos Simão | Franco Sciolla Ferrari | Frankhil Contreras Salgado |
 | Gabriel Hernandez Rozo | Gustavo dos Santos Cunha | Hubertt Kenned Elias Jr |
 | Ícaro Vinícius de Souza Juvenal | João Lucas Lins Bomfim | João Manoel Folador Rodriguez |
-| João Rui Barbosa de Alencar | Julio Cesar do Carmo | Leví Pereira Quissola |
-| Lucas Rigolo Ortiz de Camargo  | Luellen Pereira Rocha | Luiz Augusto da Cruz Meleiro |
-| Luiz Guilherme Roquette Lopreato | Magnus Costa Miranda | Marcelo Dahan Gomes da Silva |
-| Marcos Vinícius Aquino Lopes | Mateus de Andrade Vasconcelos | Nathalia Wisniewski Siqueira |
-| Sônia Kesserlingh | Thiago da Silva Oliveira | Thiago Francisco Ferreira |
-| Tiago Domingues Figueiredo | Tiago Silva Marques |  |
+| João Paulo Martins Laudares dos Santos | João Rui Barbosa de Alencar | Julio Cesar do Carmo |
+| Leví Pereira Quissola | Lucas Rigolo Ortiz de Camargo  | Luellen Pereira Rocha |
+| Luiz Augusto da Cruz Meleiro | Luiz Guilherme Roquette Lopreato | Magnus Costa Miranda |
+| Marcelo Dahan Gomes da Silva | Marcos Vinícius Aquino Lopes | Mateus de Andrade Vasconcelos |
+| Nathalia Wisniewski Siqueira | Sônia Kesserlingh | Thiago da Silva Oliveira |
+| Thiago Francisco Ferreira | Tiago Domingues Figueiredo | Tiago Silva Marques |
 
-### 🥈 Prata (9+ meses) — 3 membros
+### 🥈 Prata (9+ meses) — 2 membros
 
 | | | |
 |---|---|---|
-| Ariel Toledo Goulart de Assis | João Paulo Martins Laudares dos Santos | Maria Eduarda Alves Barnabé |
+| Ariel Toledo Goulart de Assis | Maria Eduarda Alves Barnabé |  |
 
-### 🌟 Apoiador (6+ meses) — 6 membros
+### 🌟 Apoiador (6+ meses) — 7 membros
 
 | | | |
 |---|---|---|
 | Matheus Feliciano Barros Gomes | Edilton Nunes da Silva | Admilson Lopes Vieira |
 | Ângelo Lucas Silveira Castro | Gisele Garducci | Lucas Pontes Leal |
+| João Vitor de Souza Paz |  |  |
 
-### 🔹 Novo apoiador — 11 membros
+### 🔹 Novo apoiador — 10 membros
 
 | | | |
 |---|---|---|
-| João Vitor de Souza Paz | Vitória Silva | Leonardo Holanda |
-| Artur Florencio Cornacini | Gilberto Ribeiro Pinto Júnior | Pedro Luiz de Queiroz Martins |
-| Vinícius Cardoso Pereira da Silva | Rita Viana | Carlos Eduardo Pantoja |
-| Matheus Rodrigues Gonçalves | Willian Martins |  |
+| Vitória Silva | Leonardo Holanda | Artur Florencio Cornacini |
+| Gilberto Ribeiro Pinto Júnior | Pedro Luiz de Queiroz Martins | Vinícius Cardoso Pereira da Silva |
+| Rita Viana | Carlos Eduardo Pantoja | Matheus Rodrigues Gonçalves |
+| Willian Martins |  |  |
 
 ### 🎓 Bolsistas — 1 membro
 
